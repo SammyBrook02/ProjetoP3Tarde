@@ -35,7 +35,7 @@ public class LancamentoController {
         return ResponseEntity.ok(page);
     }
 
-    @GetMapping("{/id}")
+    @GetMapping("/{id}")
     public ResponseEntity<DadosDetalhamentoLancamento> detalhar(@PathVariable Long id){
         var lancamento = services.detalharLancamento(id);
         return ResponseEntity.ok(new DadosDetalhamentoLancamento(lancamento));
