@@ -1,5 +1,6 @@
 package com.financeiro.projeto.entities;
 
+import com.financeiro.projeto.dto.DadosAtualizarCategoria;
 import com.financeiro.projeto.dto.DadosCadastroCategoria;
 import jakarta.persistence.*;
 import jakarta.transaction.Transactional;
@@ -26,11 +27,10 @@ public class Categoria {
     }
 
 
-//    public void atualizarInformacoes(DadosAtualizacaoCategoria dados) {
-//        if (dados.name() != null) {
-//            this.name = dados.name();
-//        }
-//    }
-//}
+    public void atualizarInformacoes(DadosAtualizarCategoria dados) {
+        if (dados.nome() != null) {
+            this.name = dados.nome();
+        }
+    }
 
 }

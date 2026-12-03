@@ -35,7 +35,7 @@ public class  PessoaController {
     }
 @GetMapping
     public ResponseEntity<Page<DadosListagemPessoa>> listar(@PageableDefault(
-            size = 10, sort = {"nome"} ) Pageable paginacao){
+            size = 10, sort = {"nome"}) Pageable paginacao){
 
         Page<DadosListagemPessoa> page =
         services.listarPessoa(paginacao);
