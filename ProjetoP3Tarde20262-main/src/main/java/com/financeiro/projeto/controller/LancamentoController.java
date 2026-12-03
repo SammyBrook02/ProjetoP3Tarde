@@ -49,10 +49,10 @@ public class LancamentoController {
 
     }
 
-
-
-
-
-
+    @DeleteMapping("/{id}")
+    public ResponseEntity<Void> excluir(@PathVariable Long id) {
+        services.excluirLancamento(id);
+        return ResponseEntity.noContent().build();
+    }
 
 }

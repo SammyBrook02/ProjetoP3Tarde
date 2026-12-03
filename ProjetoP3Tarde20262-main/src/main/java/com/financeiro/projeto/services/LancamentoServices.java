@@ -62,4 +62,8 @@ public class LancamentoServices {
         lancamento.atualizarInformacoes(dados, categoria, pessoa);
         return lancamento;
     }
+
+    public void excluirLancamento(Long id) {
+        lancamentoRepository.deleteById(id);
+    }
 }
