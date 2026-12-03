@@ -57,9 +57,11 @@ public class  PessoaController {
     }
 
     @DeleteMapping("/{id}")
-    public ResponseEntity excluir(@PathVariable Long id){
+    public ResponseEntity<Void> excluir(@PathVariable Long id){
         services.excluirPessoa(id);
         return ResponseEntity.noContent().build();
     }
+
+
 
 }

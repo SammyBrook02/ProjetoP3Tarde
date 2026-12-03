@@ -52,6 +52,13 @@ public class CategoriaController {
         return ResponseEntity.ok(new DadosDetalhamentoCategoria(categoria));
     }
 
+    @DeleteMapping("/{id}")
+    public ResponseEntity<Void> excluir(@PathVariable Long id){
+        services.excluirCategoria(id);
+        return ResponseEntity.noContent().build();
+    }
+
+
 
     }
 

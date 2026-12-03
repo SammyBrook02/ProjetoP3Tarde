@@ -39,4 +39,8 @@ public class CategoriaServices {
         categoria.atualizarInformacoes(dados);
         return categoria;
     }
+
+    public void excluirCategoria(Long id) {
+        repository.deleteById(id);
+    }
 }
