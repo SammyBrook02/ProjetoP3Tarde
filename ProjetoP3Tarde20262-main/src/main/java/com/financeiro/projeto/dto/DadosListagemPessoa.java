@@ -1,17 +1,18 @@
 package com.financeiro.projeto.dto;
 
-
 import com.financeiro.projeto.entities.Pessoa;
 
 public record DadosListagemPessoa(
         Long id,
-        String nome
+        String nome,
+        DadosEndereco endereco
 ) {
 
-    public DadosListagemPessoa(Pessoa pessoa){
-        this (
+    public DadosListagemPessoa(Pessoa pessoa) {
+        this(
                 pessoa.getId(),
-                pessoa.getNome()
+                pessoa.getNome(),
+                new DadosEndereco(pessoa.getEndereco())
         );
     }
 }

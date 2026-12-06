@@ -1,5 +1,6 @@
 package com.financeiro.projeto.dto;
 
+import com.financeiro.projeto.entities.Endereco;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Pattern;
 
@@ -17,6 +18,17 @@ public record DadosEndereco(
         String cidade,
         @NotBlank
         String uf
-
 ) {
+
+        public DadosEndereco(Endereco endereco) {
+                this(
+                        endereco.getLogradouro(),
+                        endereco.getNumero(),
+                        endereco.getComplemento(),
+                        endereco.getBairro(),
+                        endereco.getCep(),
+                        endereco.getCidade(),
+                        endereco.getUf()
+                );
+        }
 }
