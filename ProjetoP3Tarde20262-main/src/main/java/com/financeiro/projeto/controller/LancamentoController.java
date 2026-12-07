@@ -30,7 +30,7 @@ public class LancamentoController {
 
     @GetMapping
     public ResponseEntity<Page<DadosDetalhamentoLancamento>> listar(
-            @PageableDefault(size = 10, sort = {"id"})Pageable paginacao) {
+            @PageableDefault(size = 10, sort = {"codigo"})Pageable paginacao) {
         Page<DadosDetalhamentoLancamento> page = services.listarLancamento(paginacao);
         return ResponseEntity.ok(page);
     }

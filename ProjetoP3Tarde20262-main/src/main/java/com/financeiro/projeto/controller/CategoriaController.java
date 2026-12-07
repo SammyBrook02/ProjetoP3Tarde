@@ -34,7 +34,7 @@ public class CategoriaController {
         }
         @GetMapping
         public ResponseEntity<Page<DadosDetalhamentoCategoria>> listar(@PageableDefault(
-                size = 10, sort = {"nome"})Pageable paginacao){
+                size = 10, sort = {"name"})Pageable paginacao){
 
          Page<DadosDetalhamentoCategoria> page = services.listarCategoria(paginacao);
          return ResponseEntity.ok(page);
